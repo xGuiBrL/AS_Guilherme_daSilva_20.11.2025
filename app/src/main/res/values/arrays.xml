@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Categorías para los spinners -->
+    <string-array name="categorias">
+        <item>Familia</item>
+        <item>Oficina</item>
+        <item>Niños</item>
+        <item>Universidad</item>
+        <item>Fiesta</item>
+        <item>Divertido</item>
+        <item>Increíble</item>
+        <item>Desarrolladores</item>
+        <item>Videojuegos</item>
+    </string-array>
+
+    <!-- Categorías con opción "Todas" para filtro -->
+    <string-array name="categorias_con_todas">
+        <item>Todas</item>
+        <item>Familia</item>
+        <item>Oficina</item>
+        <item>Niños</item>
+        <item>Universidad</item>
+        <item>Fiesta</item>
+        <item>Divertido</item>
+        <item>Increíble</item>
+        <item>Desarrolladores</item>
+        <item>Videojuegos</item>
+    </string-array>
+</resources>

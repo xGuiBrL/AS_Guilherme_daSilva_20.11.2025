@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quick Excuses</string>
+
+    <!-- Splash -->
+    <string name="cargando">Cargando…</string>
+
+    <!-- Main -->
+    <string name="excusas_api">Excusas API</string>
+    <string name="excusas_bdd">Excusas BDD</string>
+    <string name="generador_random">Generador Random</string>
+    <string name="bienvenida">Bienvenido Quick Excuses</string>
+
+    <!-- API List -->
+    <string name="filtrar_categoria">Filtrar por categoría</string>
+    <string name="todas">Todas</string>
+
+    <!-- Categorías -->
+    <string name="familia">Familia</string>
+    <string name="oficina">Oficina</string>
+    <string name="ninos">Niños</string>
+    <string name="universidad">Universidad</string>
+    <string name="fiesta">Fiesta</string>
+    <string name="divertido">Divertido</string>
+    <string name="increible">Increíble</string>
+    <string name="desarrolladores">Desarrolladores</string>
+    <string name="videojuegos">Videojuegos</string>
+
+    <!-- BD List -->
+    <string name="agregar_excusa">Agregar excusa</string>
+
+    <!-- Random Generator -->
+    <string name="seleccionar_categoria">Seleccionar categoría</string>
+    <string name="generar_excusa">Generar Excusa</string>
+    <string name="excusa_generada">Tu excusa aparecerá aquí</string>
+
+    <!-- Items -->
+    <string name="id_label">ID:</string>
+    <string name="excusa_label">Excusa:</string>
+    <string name="categoria_label">Categoría:</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!-- Formularios -->
+    <string name="excusa_hint">Escribe tu excusa aquí</string>
+    <string name="agregar">Agregar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="editar_excusa_title">Editar Excusa</string>
+    <string name="agregar_excusa_title">Agregar Nueva Excusa</string>
+</resources>
